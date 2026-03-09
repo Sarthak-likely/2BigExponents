@@ -1,25 +1,23 @@
 # 2BigExponents 🏛️
 
-Calculate 2^n up to **4 billion** on **2GB RAM phones** in minutes!
+Calculate big 2^n inputs on **2GB RAM phones** in minutes!
 
 [![ARM64](https://img.shields.io/badge/arch-ARM64-red)](https://developer.arm.com/)
 [![NEON](https://img.shields.io/badge/SIMD-NEON-blue)](https://developer.arm.com/architectures/instruction-sets/simd-isas/neon)
-[![Termux](https://img.shields.io/badge/Termux-compatible-green)](https://termux.com/)
+[![Termux](https://img.shields.io/badge/Termux-compatible-green)](https://termux.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 🚀 Performance
 ```
 
 2^83M (25 million digits) → 12.5 seconds on Vivo Y91i
-2^4B (1.2 billion digits) → 10 minutes
-Memory: 216KB CONSTANT (was 2GB!)
 Binary: 12KB (was 32KB)
 Source: 3.2KB (was 26KB)
 
 ```
 
 ## 📱 Tested On
-- Vivo Y91i (India, 2GB RAM, Cortex-A53) - ✅ 12.5s for 2^83M
+- Vivo Y91i (India, 2GB RAM, Cortex-A53)
 
 ## 🏛️ **THE 16 PILLARS OF OPTIMIZATION**
 
@@ -78,8 +76,7 @@ Single-letter variables = 59% smaller AST
 | 2^1K | 302 | 0.001s | 216KB |
 | 2^1M | 301K | 0.92s | 216KB |
 | 2^10M | 3.0M | 2.8s | 216KB |
-| 2^83M | 25M | 12.5s | 216KB |
-| 2^4B | 1.2B | 10min | 216KB |
+
 
 ## 🔧 **Installation (Termux)**
 ```bash
@@ -95,7 +92,7 @@ make && make install
 ```bash
 2big 1000                    # 2^1000 to stdout
 2big 83000000 -o output.txt  # 2^83M to file
-2big 4B --head 50 --tail 50  # Preview digits
+2big 42000000 --head 50 --tail 50  # Preview digits
 2big 1000000 -b              # Benchmark
 2big -h                      # Show help
 ```
@@ -130,4 +127,4 @@ MIT - Use freely, modify freely, share freely.
 
 ---
 
-3.2KB of source. 12KB of binary. 4 billion exponents. 2GB RAM phones. 16 pillars. 🏛️🔥
+3.2KB of source. 12KB of binary. 83 million exponents. 2GB RAM phones. 16 pillars. 🏛️🔥
